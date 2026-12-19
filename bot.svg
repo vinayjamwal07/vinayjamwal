@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 740">
+<defs>
+ <linearGradient id="shell" x2=".44" y2=".96"><stop stop-color="#fcffff"/><stop offset=".3" stop-color="#aac4d3"/><stop offset=".63" stop-color="#7c919e"/><stop offset="1" stop-color="#243341"/></linearGradient>
+ <linearGradient id="ear" x2="1" y2=".5"><stop stop-color="#e5ffff"/><stop offset=".3" stop-color="#759ea2"/><stop offset=".55" stop-color="#88dbd3"/><stop offset="1" stop-color="#253943"/></linearGradient>
+ <linearGradient id="coat" x2=".5" y2="1"><stop stop-color="#43535d"/><stop offset=".5" stop-color="#12202b"/><stop offset="1" stop-color="#0a1118"/></linearGradient>
+ <radialGradient id="glass" cx=".45" cy="0" r="1"><stop stop-color="#7d9fbe"/><stop offset=".23" stop-color="#283b4e"/><stop offset=".32" stop-color="#07101b"/><stop offset="1" stop-color="#101d25"/></radialGradient>
+ <filter id="blur" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<g stroke="#263743" stroke-width="4"><path fill="url(#coat)" d="M18 778Q16 537 150 480Q292 401 463 469Q580 487 606 778Z"/>
+<rect x="225" y="360" width="153" height="180" rx="68" fill="#14212d"/>
+<path d="M240 423h126m-126 19h126m-126 19h126" stroke="#405965" stroke-width="10"/>
+<path fill="url(#coat)" d="M300 640Q248 546 124 532Q90 422 220 470L300 552Q468 350 488 514Q368 548 300 640Z"/>
+<path d="M148 552L293 735 448 538" stroke="#4eb6a6" stroke-width="23" fill="none"/>
+</g>
+<g transform="rotate(6 310 270)">
+<path d="M535 178V16" fill="none" stroke="#17262e" stroke-width="13"/><circle cx="535" cy="24" r="12" fill="#71f9ea"/>
+<rect x="44" y="45" width="493" height="390" rx="162" fill="url(#shell)"/>
+<rect x="28" y="90" width="415" height="305" rx="125" fill="url(#glass)" stroke="#1d2b37" stroke-width="10"/>
+<path d="M153 206v68m151-68v68" stroke="#28ffc9" stroke-width="58" stroke-linecap="round" filter="url(#blur)" opacity=".58"/>
+<path d="M153 206v68m151-68v68" stroke="#91fff0" stroke-width="35" stroke-linecap="round"/>
+<ellipse cx="506" cy="246" rx="59" ry="107" fill="#111e2b"/><ellipse cx="537" cy="246" rx="48" ry="94" fill="url(#ear)" stroke="#78fcea" stroke-width="5"/>
+<ellipse cx="550" cy="245" rx="19" ry="49" fill="#12232d" stroke="#546f80" stroke-width="6"/>
+<path d="M550 238v19" stroke="#83ebd9" stroke-width="6" stroke-linecap="round"/>
+</g></svg>
