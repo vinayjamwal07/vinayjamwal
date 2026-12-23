@@ -1,157 +1,234 @@
 <!doctype html>
-<html lang="en-CA" class="no-gpu">
+<html lang="en-CA">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vinay Jamwal | Identity &amp; Security</title>
-<meta name="description" content="Toronto-based IT professional focused on identity and access management, application security and incident investigation. Explore Vinay Jamwal’s projects, experience and training.">
-<meta name="theme-color" content="#080f14">
-<link rel="icon" href="vj.svg" type="image/svg+xml">
+<title>Vinay Jamwal | Identity &amp; Security Operations</title>
+<meta name="description" content="Vinay Jamwal, Toronto. Explore a Microsoft 365 mailbox investigation, an MFA fix and an interactive access control demo informed by my work in IT support and software development.">
+<meta name="theme-color" content="#090e12">
+<link rel="icon" href="vj.svg">
 <link rel="stylesheet" href="style.css">
-<script defer src="portrait.js"></script>
-<script defer src="content.js"></script>
+<script src="main.js" defer></script>
 </head>
 <body>
-<a href="#about" class="skip">Skip to content</a>
-<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
- <symbol id="chat" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13.3 7.9L3 21l1.2-4.6A9 9 0 1 1 21 12Z"/><path d="M8 10h8M8 14h5"/></symbol>
- <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16m-8-8v16"/></symbol>
- <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3" d="M8 5v14M16 5v14"/></symbol>
- <symbol id="go" viewBox="0 0 24 24"><path d="M6 4 20 12 6 20Z"/></symbol>
- <symbol id="in" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 1h20q1 0 1 1v20q0 1-1 1H2q-1 0-1-1V2q0-1 1-1m2 8v11h3.5V9Zm1.75-5a1.94 1.94 0 1 0 0 3.88 1.94 1.94 0 1 0 0-3.88M10 9v11h3.3v-5.9c0-2.9 3.6-3.2 3.6 0V20h3.3v-6.8c0-5.6-5.7-5-7-2.8V9Z" fill-rule="evenodd"/></symbol>
+<svg xmlns="http://www.w3.org/2000/svg" class="defs" focusable="false" aria-hidden="true">
+<symbol id="linkedin" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M3 2h18a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1m2 8v9h3v-9zm1.5-5.1a1.65 1.65 0 1 0 .01 3.3 1.65 1.65 0 0 0-.01-3.3M10 10v9h3v-4.7c0-2.6 3-2.8 3 0V19h3v-5.45c0-4.25-4.1-4.65-6-2.5V10z" fill-rule="evenodd"/></symbol>
+<symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1.6a10.6 10.6 0 0 0-3.35 20.66c.53.1.72-.23.72-.51v-2c-2.97.63-3.6-1.25-3.6-1.25-.48-1.22-1.18-1.55-1.18-1.55-.96-.65.07-.64.07-.64 1.06.07 1.62 1.09 1.62 1.09.94 1.6 2.46 1.14 3.12.87.1-.68.37-1.14.68-1.4-2.37-.28-4.86-1.2-4.86-5.25 0-1.16.42-2.11 1.1-2.86-.11-.26-.47-1.35.1-2.82 0 0 .9-.28 2.92 1.09a10.25 10.25 0 0 1 5.32 0c2.03-1.37 2.92-1.09 2.92-1.09.57 1.47.21 2.56.1 2.82.69.75 1.1 1.7 1.1 2.86 0 4.06-2.49 4.96-4.87 5.24.39.33.73.97.73 1.96v2.93c0 .28.19.61.73.51A10.6 10.6 0 0 0 12 1.6"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M20.8 11.5a9 9 0 0 1-12.9 8.1L3 21l1.4-5A9 9 0 1 1 20.8 11.5Z"/><path d="M8.3 10h7.4m-7.4 4h4.4"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.1-8 12-8 12S4 15.1 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+<symbol id="shield" viewBox="0 0 48 48"><path d="M24 4Q15 10 8 11v11q0 14 16 22 16-8 16-22V11Q32 9 24 4Z"/><path d="m16.5 23 5.5 5.5L32.5 18"/></symbol>
+<symbol id="code" viewBox="0 0 48 48"><path d="m13 14-10 10 10 10m22-20 10 10-10 10M29 7 19 41"/></symbol>
+<symbol id="print" viewBox="0 0 48 48"><path d="M9 11Q24-3 39 11M4 24a20 20 0 0 1 40 1M7 33q2-3 2-9a15 15 0 0 1 30 0q0 7-2 12M11 37q3-5 3-13a10 10 0 0 1 20 0q0 11-4 17M15 41q4-6 4-17a5 5 0 0 1 10 0q0 12-4 20M24 24q0 12-4 19"/></symbol>
 </svg>
-<header>
- <a href="#about" aria-label="Vinay Jamwal, home" class="logo"><img src="vj.svg" alt="" width="56" height="44"></a>
- <nav aria-label="Main navigation" id="links">
-  <a href="#about" aria-current="location">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#training">Training</a>
- </nav>
- <a href="#contact" class="touch"><svg><use href="#chat"/></svg>Get in touch</a>
- <button class="menu" aria-controls="links" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
-</header>
-<div class="scene" aria-hidden="true">
- <div class="glow"></div>
- <div class="sculpt"><img src="bot.svg" alt=""></div>
- <canvas id="portrait"></canvas>
- <div class="noise"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a href="#home" class="brand" aria-label="Vinay Jamwal home"><img src="vj.svg" width="55" height="40" alt=""></a>
+<nav id="nav" aria-label="Main"><a href="#home" aria-current="location">Home</a><a href="#work">Work</a><a href="#journey">Experience</a><a href="#lab">IAM lab</a><a href="#notes">Notes</a></nav>
+<a class="talk" href="#contact"><svg><use href="#chat"/></svg>Let’s talk</a>
+<button class="toggle" aria-label="Menu" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+</div></header>
+<main id="main" tabindex="-1">
+<section id="home">
+<div class="wrap hero">
+<div class="intro">
+<div class="meta"><i></i>Open to work<span></span><svg><use href="#pin"/></svg>Toronto, Canada</div>
+<h1>Vinay <br>Jamwal<span>.</span></h1>
+<h2>Identity &amp; Security Operations</h2>
+<p>I’ve managed 450 Active Directory accounts, from onboarding to offboarding. I’ve also investigated suspicious sign-ins and unauthorized email forwarding in Microsoft 365.</p>
+<div class="actions"><a href="#work" class="cta">View case studies</a>
+<a class="social" aria-label="LinkedIn profile" href="https://www.linkedin.com/in/vinay-jamwal/" target="_blank" rel="noopener"><svg><use href="#linkedin"/></svg></a>
+<a class="social" aria-label="GitHub profile" href="https://github.com/vinayjamwal07" target="_blank" rel="noopener"><svg><use href="#github"/></svg></a></div>
 </div>
-<main>
- <section id="about" tabindex="-1">
-  <div class="block">
-   <div class="eyebrow status"><i></i>Open to work <b></b> Toronto, Canada</div>
-   <h1>Vinay <br>Jamwal<span>.</span></h1>
-   <p class="role">Identity &amp; Access Management</p>
-   <p class="lead">I managed 450 accounts across Entra ID, Active Directory and Microsoft 365. I also found a gap in MFA enforcement and verified the fix.</p>
-   <div class="actions"><a href="#projects" class="primary">View projects</a><a class="secondary" href="https://www.linkedin.com/in/vinay-jamwal" target="_blank" rel="noopener noreferrer"><svg><use href="#in"/></svg>LinkedIn</a></div>
-  </div>
-  <a class="scroll" href="#experience"><span></span>Scroll to explore</a>
- </section>
- <section id="experience" class="right">
-  <div class="block">
-   <div class="eyebrow">Career history</div>
-   <h2>Experience<span>.</span></h2>
-   <div class="jobs">
-    <details open>
-     <summary><span>IT Support Specialist<small>Academy of Learning Career College</small></span><time>2024 – 2026</time><svg><use href="#plus"/></svg></summary>
-     <div class="job"><small>Toronto, ON · Aug 2024 – Sep 2026</small><p>I managed provisioning, permissions, licensing and security settings for 450 accounts in Active Directory, Microsoft Entra ID and Microsoft 365. I supported 300+ users and prepared 10–15 workstations a week for new and existing staff.</p></div>
-    </details>
-    <details>
-     <summary><span>Senior Software Engineer<small>Elevate</small></span><time>2020 – 2023</time><svg><use href="#plus"/></svg></summary>
-     <div class="job"><small>Chandigarh, India · Mar 2020 – Dec 2023</small><p>I traced 10–12 production incidents and defects a month through application logs, data flows and integrations. I flagged security issues, tested fixes and supported quarterly releases of a Java platform used across four regions.</p></div>
-    </details>
-    <details>
-     <summary><span>Software Engineer<small>Tech Rogers</small></span><time>2018 – 2020</time><svg><use href="#plus"/></svg></summary>
-     <div class="job"><small>Chandigarh, India · Mar 2018 – Feb 2020</small><p>I investigated recurring crashes in a Java and MySQL customer management application. I worked directly with customers to reproduce issues, implement fixes and check the results before release.</p></div>
-    </details>
-    <details>
-     <summary><span>Automation Engineer<small>IIA Solutions</small></span><time>2016 – 2018</time><svg><use href="#plus"/></svg></summary>
-     <div class="job"><small>Chandigarh, India · Jan 2016 – Feb 2018</small><p>I programmed PLCs, HMI screens and SCADA systems for pharmaceutical, food and rail manufacturing. I diagnosed equipment faults and upgraded legacy controls using Siemens, Allen-Bradley, Delta and Schneider Electric systems.</p></div>
-    </details>
-    <details>
-     <summary><span>Android Developer<small>Virtuoso Net Soft</small></span><time>2013 – 2016</time><svg><use href="#plus"/></svg></summary>
-     <div class="job"><small>Chandigarh, India · Mar 2013 – Jan 2016</small><p>I delivered two Android apps published on Google Play, implemented local storage with SQLite and tracked down defects through testing and debugging.</p></div>
-    </details>
-   </div>
-  </div>
- </section>
- <section id="projects">
-  <div class="block">
-   <div class="eyebrow">Selected work</div>
-   <h2>Projects<span>.</span></h2>
-   <p class="intro">Explore two case studies or try AccessFlow to see how a stale account status can affect an access decision.</p>
-   <div class="work">
-    <button data-open="mfa"><span class="art security"></span><span><small>Application security · 2025</small>MFA enforcement review</span><svg><use href="#plus"/></svg></button>
-    <button data-open="lab"><span class="art flow"></span><span><small>Interactive IAM demo</small>AccessFlow</span><svg><use href="#plus"/></svg></button>
-    <button data-open="archive"><span class="art data"></span><span><small>Enterprise software · 2021</small>Contract data archival</span><svg><use href="#plus"/></svg></button>
-   </div>
-  </div>
- </section>
- <section id="training" class="right">
-  <div class="block">
-   <div class="eyebrow">Education &amp; skills</div>
-   <h2>Training<span>.</span></h2>
-   <div class="training">
-    <h3>Network Security Professional</h3>
-    <small>NPower Canada · In progress</small>
-    <p>I’m studying firewall administration, network monitoring and incident response. I’ve completed Fortinet NSE 1, 2 and 3 and am preparing for NSE 4 in FortiOS.</p>
-    <h3>Bachelor’s in Information Technology</h3>
-    <small>Kurukshetra, India · April 2012</small>
-   </div>
-   <dl>
-    <div><dt>Identity</dt><dd>Microsoft Entra ID, Active Directory, Microsoft 365, provisioning and access permissions</dd></div>
-    <div><dt>Security</dt><dd>FortiGate, FortiAnalyzer, Wireshark, VPNs and log analysis</dd></div>
-    <div><dt>Engineering</dt><dd>Java, Spring, SQL, REST APIs, PowerShell and Python</dd></div>
-   </dl>
-  </div>
- </section>
- <section id="contact">
-  <div class="block">
-   <div class="eyebrow status"><i></i>Open to work <b></b> Toronto, Canada</div>
-   <h2>Get in<br>touch<span>.</span></h2>
-   <p class="intro">I’m looking for IAM Analyst, Security Analyst, entry-level Security Engineer and Cybersecurity Technician roles.</p>
-   <div class="actions"><a class="primary" href="https://www.linkedin.com/in/vinay-jamwal" target="_blank" rel="noopener noreferrer"><svg><use href="#in"/></svg>Connect on LinkedIn</a></div>
-  </div>
-  <a href="#about" class="back">Back to top</a>
- </section>
+<div class="stage" aria-hidden="true">
+<div class="halo"></div><div class="grid"></div>
+<svg class="orbit" viewBox="0 0 600 600">
+<circle cx="300" cy="300" r="280"/><circle cx="300" cy="300" r="253" stroke-dasharray="2 9"/><circle cx="300" cy="300" r="217"/>
+<ellipse cx="300" cy="300" rx="328" ry="176" transform="rotate(-34 300 300)"/>
+<g class="points"><circle cx="145" cy="67" r="4"/><circle cx="562" cy="399" r="5"/><circle cx="26" cy="356" r="3"/><circle cx="436" cy="87" r="3"/></g></svg>
+<img class="portrait" src="vinay.png" alt="" width="1254" height="1254" fetchpriority="high">
+<div class="tile code"><svg><use href="#code"/></svg></div><div class="tile shield"><svg><use href="#shield"/></svg></div><div class="tile finger"><svg><use href="#print"/></svg></div>
+</div>
+</div>
+</section>
+<section class="part wrap" id="work" aria-labelledby="workTitle">
+<div class="eyebrow">Selected work</div>
+<h2 id="workTitle">Case studies<span>.</span></h2>
+<div class="studies">
+<article>
+<div class="art mail" aria-hidden="true">
+<svg viewBox="0 0 400 220" class="cover">
+<defs>
+ <linearGradient id="envelope" x2=".8" y2="1"><stop stop-color="#fff1c9"/><stop offset="1" stop-color="#f6a564"/></linearGradient>
+ <linearGradient id="fold" x2=".4" y2="1"><stop stop-color="#ffda9f"/><stop offset="1" stop-color="#ba603c"/></linearGradient>
+</defs>
+<g fill="none" stroke="#ffcc9950" stroke-width="1">
+<path d="M0 76h60l33 33h215l39-39h53M0 93h50l34 34h220l44 44h52M0 153h68l23-23h264l25-25h20"/>
+<path stroke-dasharray="3 7" d="M0 50h95l34 34h150l46-46h75M0 187h73l32-32h215l38 38h42"/>
+</g>
+<g stroke="none" fill="#ffcc97"><circle cx="60" cy="76" r="3"/><circle cx="68" cy="153" r="3"/><circle cx="347" cy="70" r="3"/><circle cx="348" cy="171" r="3"/></g>
+<g transform="rotate(-9 200 110)" stroke-width="2" stroke-linejoin="round">
+ <rect x="110" y="61" width="175" height="113" rx="17" fill="#90412c" stroke="#783823"/>
+ <rect x="110" y="54" width="175" height="113" rx="17" fill="url(#fold)" stroke="#ffd198"/>
+ <path d="M114 160l78-55q5-4 11 0l78 55q-4 7-15 7H130q-12 0-16-7Z" fill="url(#envelope)" stroke="#ffdc9d"/>
+ <path d="M111 66l76 58q11 9 22 0l75-58q-3-12-16-12H128q-13 0-17 12Z" fill="url(#envelope)" stroke="#ffeac1"/>
+</g>
+<g transform="translate(287 67) rotate(10)" stroke-width="3"><circle r="33" fill="#301c18" stroke="#ffad74"/><path d="M0-15V4M0 14v.4" stroke="#ffc99c" stroke-width="7"/></g>
+</svg>
+</div>
+<div class="story">
+<div class="label">Email security</div>
+<h3>An inbox rule the owner didn’t create</h3>
+<p>A Microsoft Defender alert led me to a rule that forwarded mail to an address the user didn’t recognize. I checked the sign-ins and worked with her to secure the account.</p>
+<button data-case="mailCase" aria-label="Read about the mailbox investigation">Read the investigation</button>
+</div>
+</article>
+<article>
+<div class="art mfa" aria-hidden="true">
+<svg viewBox="0 0 400 220" class="cover">
+<defs>
+ <linearGradient id="edge" x2="0.9" y2="1"><stop stop-color="#cefff2"/><stop offset=".5" stop-color="#64ecd0"/><stop offset="1" stop-color="#189d88"/></linearGradient>
+ <linearGradient id="face" x2=".55" y2="1"><stop stop-color="#287873"/><stop offset="1" stop-color="#103d40"/></linearGradient>
+</defs>
+<g stroke="#69ffdc52" stroke-width="1"><circle cx="200" cy="110" r="96"/><circle cx="200" cy="110" r="126" stroke-dasharray="2 7" stroke-width="3"/><circle cx="200" cy="110" r="151"/><ellipse cx="200" cy="110" rx="183" ry="56" transform="rotate(-21 200 110)"/></g>
+<g fill="#80f9de" stroke="none"><circle cx="64" cy="128" r="4"/><circle cx="296" cy="110" r="4"/><circle cx="335" cy="42" r="3"/></g>
+<g transform="translate(200 110) rotate(10)">
+<path d="M0-78Q-36-57-67-55V-3Q-67 45 0 84Q67 45 67-3V-55Q36-57 0-78Z" fill="#137c70" stroke="#114e4c" stroke-width="3"/>
+<path d="M0-85Q-36-64-67-62V-10Q-67 38 0 77Q67 38 67-10V-62Q36-64 0-85Z" fill="url(#edge)" stroke="#a0ffea"/>
+<path d="M0-71Q-28-55-55-52V-12Q-55 30 0 63Q55 30 55-12V-52Q28-55 0-71Z" fill="url(#face)" stroke="#256f6c"/>
+<path d="M-9 1a18 18 0 1 1 18 0l5 25h-28Z" fill="url(#edge)" stroke="none"/>
+</g></svg>
+</div>
+<div class="story">
+<div class="label">Application security</div>
+<h3>Data appeared before the MFA check</h3>
+<p>The sign-in screen was still asking for a code when protected data became available. I showed the developers what happened and verified their fix.</p>
+<button data-case="mfaCase" aria-label="Read about the MFA review">Read the MFA review</button>
+</div>
+</article>
+<article>
+<div class="art archive" aria-hidden="true">
+<svg viewBox="0 0 400 220" class="cover">
+<defs>
+ <linearGradient id="plates" x2=".65" y2="1"><stop stop-color="#e1dfff"/><stop offset=".5" stop-color="#b2a6ff"/><stop offset="1" stop-color="#8874ed"/></linearGradient>
+ <g id="plate" stroke-linejoin="round">
+ <path d="M-102 1v11q0 5 7 8l86 39q9 5 18 0l86-39q7-3 7-8V1Z" fill="#554bb6" stroke="#9485fd"/>
+ <path d="M-95-7l86-39q9-5 18 0L95-7q14 7 0 14L9 46q-9 5-18 0L-95 7q-14-7 0-14Z" fill="url(#plates)" stroke="#e3dcff"/>
+ <path d="M68 24l11-5" stroke="#e5e7ff" stroke-width="3"/>
+ </g>
+</defs>
+<g stroke="#b7aeff38" stroke-width="1"><path d="M-10 50l397 180M44 0l371 170M175 0l242 111M-10 112l255 115M-10 170l122 57M-10 170L371 0M-10 110L232 0M-10 50L101 0M27 220l395-180M161 220l260-119M294 220l140-64"/></g>
+<g transform="translate(200 0)"><use href="#plate" y="140" opacity=".72"/><use href="#plate" y="108" opacity=".9"/><use href="#plate" y="76"/></g>
+<path d="M160 77l37-17 39 17-39 17Z" fill="#897be6" stroke="#ecebff"/>
+</svg></div>
+<div class="story">
+<div class="label">Software engineering</div>
+<h3>From hours to a 30-minute restart</h3>
+<p>Our contract platform took two to three hours to restart. I archived older contracts and made sure the team could still find them during audits.</p>
+<button data-case="archiveCase" aria-label="Read about the contract archive">Read the engineering case</button>
+</div>
+</article>
+</div>
+</section>
+<section id="journey" class="part" aria-labelledby="journeyTitle"><div class="wrap split">
+<div class="bio">
+<div class="eyebrow">Experience</div>
+<h2 id="journeyTitle">How I got here<span>.</span></h2>
+<p>I started by building Android apps. On factory floors, I traced faults from operator screens back to controllers. At Elevate, I followed Java requests through logs and integrations.</p>
+<p>In IT support, I started setting aside time each week to review Microsoft Defender alerts. Checking a sign-in with the person behind the account became my favourite part of the job. That’s what drew me to identity and access management (IAM).</p>
+<a class="quiet-link" href="#lab">Try my access control demo</a>
+</div>
+<div class="timeline">
+<details open><summary><small>Aug 2024 – Sep 2026</small><b>IT Support Specialist</b>Academy of Learning Career College</summary>
+<p>I managed <strong>450 user accounts</strong> in Microsoft Active Directory. In a typical week, I created 5 to 6 employee accounts and about 30 student accounts. Account changes appeared in the Microsoft 365 admin centre.</p>
+<p>I set up workstations, assigned Microsoft 365 licences and updated staff access when people changed departments. During offboarding, I disabled accounts, removed licences, revoked VPN access and active sessions, and converted mailboxes to shared mailboxes.</p>
+<p>I reviewed Microsoft Defender alerts, investigated sign-ins and checked user activity in Microsoft Purview Audit.</p>
+<p>I provided Tier 1 and Tier 2 support for <strong>300+ users</strong>, documented fixes in tickets and automated recurring tasks with Python. Those scripts cut average resolution time by about 20%.</p>
+<button data-case="mailCase">Read my mailbox investigation</button></details>
+<details><summary><small>Mar 2020 – Dec 2023</small><b>Senior Software Engineer</b>Elevate Services</summary>
+<p>I built and maintained features for an enterprise SaaS platform using <strong>Java, SQL, XML and JavaScript</strong>. I worked with Oracle Database and supported deployments on WebSphere and Tomcat.</p>
+<p>When an integration failed, I traced the data flow between applications, reviewed logs and checked platform settings to find and fix the cause. I documented the fixes in knowledge articles and support procedures.</p>
+<p>I worked with clients, product managers, engineers and QA to define acceptance criteria and plan each sprint. I tested changes with QA, supported user acceptance testing (UAT) and resolved issues after release.</p>
+<button data-case="archiveCase">How we cut restart time to 30 minutes</button></details>
+<details><summary><small>Mar 2018 – Feb 2020</small><b>Java Software Developer</b>Tech Roger Pvt. Ltd.</summary>
+<p>When a customer reported a recurring crash in a Java and MySQL application, I worked with them to reproduce it. I tested the fix against the steps that had triggered the failure.</p></details>
+<details><summary><small>Jan 2016 – Feb 2018</small><b>Automation Engineer</b>IIA Solutions</summary>
+<p>I built operator screens and diagnosed faults in industrial control systems for pharmaceutical, food and rail manufacturing. I worked with PLCs, HMIs and SCADA systems from Siemens, Allen-Bradley, Delta and Schneider Electric.</p></details>
+<details><summary><small>Mar 2013 – Jan 2016</small><b>Android Developer</b>Virtuoso Net Soft</summary>
+<p>I built two Android apps published on Google Play, implemented local data storage with SQLite and tracked down defects through testing and debugging.</p></details>
+</div>
+</div></section>
+<section id="lab" class="part wrap" aria-labelledby="labTitle">
+<div class="eyebrow">Interactive IAM lab</div><h2 id="labTitle">AccessFlow<span>.</span></h2>
+<div class="split labgrid">
+<div>
+<h3>Can Alex open the staff report?</h3>
+<p>In the first scenario, the app remembers Alex’s account as active. The directory now says it’s locked. Pick a scenario or change one value to see how my access rules handle the request.</p>
+<div class="presets" role="group" aria-label="Example scenarios">
+<button data-test="locked" aria-pressed="true">Locked account</button>
+<button data-test="missing" aria-pressed="false">Missing permission</button>
+<button data-test="offline" aria-pressed="false">Directory outage</button>
+<button data-test="ok" aria-pressed="false">Valid request</button></div>
+<details class="design"><summary>Why check the directory every time?</summary>
+<p>In this design, an active account and the report permission are both required. An old answer from the cache could miss a recent lockout. I accept the extra lookup and deny access during an outage because this report contains staff data.</p></details>
+<p class="fine">This simulation runs in your browser and uses fictional data.</p>
+</div>
+<div class="sim" id="report">
+<div class="simtitle"><svg aria-hidden="true"><use href="#print"/></svg> Staff report <small>Simulation</small></div>
+<label>Directory status<select id="account"><option value="active">Active</option><option value="locked" selected>Locked</option><option value="offline">Unavailable</option></select></label>
+<label>Cached status<select id="cache"><option value="active">Active</option><option value="locked">Locked</option><option value="none">No entry</option></select></label>
+<label>Report permission<select id="permission"><option value="yes">Assigned</option><option value="no">Missing</option></select></label>
+<output for="account cache permission" aria-live="polite" aria-atomic="true"><strong>Access denied</strong><span>The directory says Alex’s account is locked. The cached status is stale.</span></output>
+<div class="testlog">
+<div class="loghead"><span>Recent decisions</span><button type="button" id="resetLab">Reset demo</button></div>
+<ol id="log" aria-label="Last three decisions, newest first"></ol>
+</div>
+</div></div>
+</section>
+<section id="notes" class="part" aria-labelledby="notesTitle"><div class="wrap split"><div>
+<div class="eyebrow">Field notes</div><h2 id="notesTitle">What I’m learning<span>.</span></h2>
+<p>Through NPower Canada’s Network Security Professional (NSP) program, I’ll practise configuring FortiGate firewalls and tracing why a connection is allowed or blocked. The program will also help me prepare for Fortinet Network Security Expert (NSE) exams.</p>
+<p class="fine"><strong>Bachelor of Technology in Information Technology</strong><br>Kurukshetra University, 2012</p></div>
+<div class="notes">
+<details><summary><small>Identity</small>Why can I sign in but still get denied?</summary><p>Signing in confirms who I am. Opening a report is a separate decision. My account can be active and my password correct while I still lack permission to see a staff report.</p><a href="#report" id="tryDenied">Try the missing permission scenario</a></details>
+<details><summary><small>Security operations</small>What can a mailbox alert tell me?</summary><p>An alert gave me a starting point. The rule told me where messages were going. The mailbox owner could tell me whether she recognized that address. I needed both pieces of information to understand why it mattered.</p><button data-case="mailCase">Read the investigation</button></details>
+<details><summary><small>Networking</small>When does a router use the default route?</summary><p>Suppose the router has a route for 172.16.100.0/24 and a default route for 0.0.0.0/0. Traffic to 172.16.100.20 follows the more specific route. The router uses the default when no more specific route matches.</p></details>
+</div>
+</div></section>
 </main>
-<button id="motion" aria-label="Pause motion" title="Pause motion"><svg><use href="#pause"/></svg><svg><use href="#go"/></svg></button>
-<div class="progress"></div>
-<dialog id="detail" aria-labelledby="dialogTitle">
- <div class="cap"><div class="eyebrow" id="category"></div><button aria-label="Close details" class="close"><svg><use href="#plus"/></svg></button></div>
- <article></article>
+<footer class="part wrap" id="contact"><div><div class="eyebrow">Toronto, Canada</div><h2>Let’s talk<span>.</span></h2>
+<p>I’m based in Toronto and open to IAM Analyst and Security Analyst roles. If your team investigates suspicious sign-ins or manages employee access, I’d love to hear from you.</p></div>
+<div class="actions"><a class="cta" href="https://www.linkedin.com/in/vinay-jamwal/" target="_blank" rel="noopener"><svg><use href="#linkedin"/></svg>Connect on LinkedIn</a><a href="https://github.com/vinayjamwal07" class="social" aria-label="GitHub profile" target="_blank" rel="noopener"><svg><use href="#github"/></svg></a></div>
+<div class="end"><span>© Vinay Jamwal</span><a href="#home">Back to top</a></div></footer>
+<dialog aria-labelledby="caseTitle" id="caseReader">
+ <div class="readerbar"><span id="category"></span><form method="dialog"><button aria-label="Close case study" autofocus>×</button></form></div>
+ <div class="reading"><h2 id="caseTitle"></h2><div id="caseBody"></div></div>
+ <div class="readerfoot"><span id="nextLabel">Next case</span><button id="nextCase" aria-describedby="nextLabel"></button></div>
 </dialog>
-<template id="mfa">
- <h2 id="dialogTitle">MFA enforcement review</h2>
- <small>August 2025 · Independent application security assessment</small>
- <p>While testing an application, I found a gap in how it enforced multi-factor authentication (MFA). The issue could have allowed unauthorized access to protected data.</p>
- <h3>Reporting the finding</h3>
- <p>I reported the finding to the development team. The potential exposure involved a dataset of more than 942,000 records.</p>
- <h3>Verifying the fix</h3>
- <p>After the developers made their changes, I retested the affected flow and confirmed that the application required the additional authentication step.</p>
+<template id="mailCase" data-topic="Email security" data-title="The unfamiliar forwarding rule" data-short="Mailbox investigation">
+<p class="lead">A high-severity alert in Microsoft Defender flagged a suspicious inbox rule. I wanted to know where the mail was going and whether the user had asked for it to go there.</p>
+<h3>Checking the alert with the user</h3>
+<p>I reviewed the account’s sign-in history and IP addresses, then inspected the Outlook rules on the user’s computer. One rule forwarded messages to an unfamiliar address. The user confirmed she hadn’t created it.</p>
+<h3>Securing the account</h3>
+<p>I removed the rule, reset the password and revoked active sessions. I escalated the incident for follow-up. We also reimaged the user’s Windows laptop.</p>
+<h3>What I could verify</h3>
+<p>I could confirm that mail was being forwarded without the user’s knowledge. The evidence didn’t establish who created the rule or how they gained access.</p>
+<p class="take">The logs showed where the mail went. The conversation with the user established whether it belonged there.</p>
 </template>
-<template id="archive">
- <h2 id="dialogTitle">Contract data archival</h2>
- <small>Elevate · February – July 2021</small>
- <p>Restarting our contract management application took two to three hours. Older contracts still had to be searchable for audits.</p>
- <h3>What I changed</h3>
- <p>I archived contracts from before 2018 using OpenText InfoArchive, XML and Amazon S3. I checked the integrity of the archived data and preserved search access for compliance reviews.</p>
- <h3>Application restart time</h3>
- <div class="timing">Before <strong>2–3 hours</strong></div><div class="bar"></div>
- <div class="timing">After <strong>30 minutes</strong></div><div class="bar short"></div>
- <p>Each scheduled restart saved 90–150 minutes, reducing the time the application was unavailable.</p>
+<template id="mfaCase" data-topic="Application security" data-title="A gap in MFA enforcement" data-short="MFA verification">
+<p class="lead">An application had just introduced multi-factor authentication (MFA). I found that protected data was already available while the application was waiting for a verification code.</p>
+<h3>Showing the discrepancy</h3>
+<p>I reported the issue directly to the development team. On a call, I showed them the difference between what the screen asked me to do and what the application had already allowed.</p>
+<h3>Retesting the fix</h3>
+<p>After the developers changed the application, they asked me to repeat the check. I confirmed that the same data stayed inaccessible until I completed the second factor.</p>
+<p class="take">A sign-in screen can look exactly right while the application behind it grants access too early.</p>
 </template>
-<template id="lab">
- <h2 id="dialogTitle">AccessFlow</h2>
- <small>Personal IAM project · In development</small>
- <p>What happens if a user’s account is locked but an app still has an old “active” status? Try this browser simulation of the access rules I’m designing for a Java project.</p>
- <div class="simulation">
-  <h3>Request to view a staff report</h3>
-  <label>Account in directory<select id="account"><option value="active">Active</option><option selected value="locked">Locked</option><option value="offline">Directory unavailable</option></select></label>
-  <label>Cached status<select id="cache"><option value="active">Active</option><option value="locked">Locked</option><option value="empty">No entry</option></select></label>
-  <label>Report permission<select id="permission"><option value="yes">Assigned</option><option value="no">Missing</option></select></label>
-  <div class="decision" role="status"><strong></strong><span></span></div>
-  <button class="reset">Reset scenario</button>
- </div>
- <p class="note">This example checks the directory for each request. A cached status alone can never grant access. The demo uses fictional data and runs entirely in this page.</p>
+<template id="archiveCase" data-topic="Software engineering" data-title="Keeping contracts searchable" data-short="Contract archival">
+<p class="lead">At Elevate Services, our contract management application took two to three hours to restart. Older contracts were taking up space in the active dataset, but the team still needed them for audits.</p>
+<h3>Moving the historical records</h3>
+<p>I archived contracts from before 2018 using OpenText InfoArchive, XML and Amazon S3. I checked the integrity of the archived records and made sure users could still search for them.</p>
+<h3>Restart time</h3>
+<div class="chart"><b>Before &nbsp; 2 to 3 hours</b><i></i><b>After &nbsp; 30 minutes</b><i></i></div>
+<p class="take">The team saved 90 to 150 minutes per restart and retained access to historical contracts for audits.</p>
 </template>
 </body>
 </html>
